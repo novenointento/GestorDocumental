@@ -1,0 +1,7 @@
+version: 2
+updates:
+  # Activar cuando existan manifests reales de frontend/backend.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"

@@ -1,0 +1,25 @@
+project:
+  name: GestorDocumental
+  language: es
+  phase: ai-structure
+  application_code_allowed: false
+
+stack:
+  frontend: React
+  backend: FastAPI
+  database: MySQL
+  ai_candidate: Ollama
+  vector_phase: future
+
+workflow:
+  development_model: spec-driven-development
+  commits: conventional-commits
+  architecture: modular-ports-and-adapters
+
+paths:
+  specs: specs
+  docs: docs
+  frontend: frontend
+  backend: backend
+  database: database
+  local_documents: documents/local

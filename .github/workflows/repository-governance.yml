@@ -1,0 +1,36 @@
+name: Repository governance
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - develop
+
+jobs:
+  required-files:
+    name: Required files
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check governance files
+        run: |
+          test -f AGENTS.md
+          test -f README.md
+          test -f CONTRIBUTING.md
+          test -f SECURITY.md
+          test -f .github/pull_request_template.md
+          test -d .agents/skills
+          test -d specs/_template
+
+  secret-smoke-check:
+    name: Secret smoke check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Look for common accidental secrets
+        run: |
+          ! grep -RInE "(BEGIN RSA PRIVATE KEY|BEGIN OPENSSH PRIVATE KEY|api[_-]?key\s*=|password\s*=.+[^e]$)" . \
+            --exclude-dir=.git \
+            --exclude=.env.example \
+            --exclude=repository-governance.yml

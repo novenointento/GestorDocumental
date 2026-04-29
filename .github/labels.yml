@@ -1,0 +1,41 @@
+# Definicion recomendada de labels para sincronizar con herramientas tipo github-label-sync.
+
+- name: bug
+  color: d73a4a
+  description: Comportamiento incorrecto
+
+- name: feature
+  color: 0e8a16
+  description: Nueva funcionalidad
+
+- name: spec
+  color: 5319e7
+  description: Trabajo asociado a Spec Driven Development
+
+- name: needs-spec
+  color: fbca04
+  description: Requiere spec antes de implementar
+
+- name: documentation
+  color: 0075ca
+  description: Documentacion
+
+- name: security
+  color: b60205
+  description: Seguridad o privacidad
+
+- name: architecture
+  color: 1d76db
+  description: Arquitectura o decisiones tecnicas
+
+- name: ai
+  color: c5def5
+  description: Asistentes, modelos, prompts o analisis IA
+
+- name: devops
+  color: 0052cc
+  description: CI, Docker, entornos o automatizacion
+
+- name: blocked
+  color: 000000
+  description: Bloqueado por decision, dependencia o acceso

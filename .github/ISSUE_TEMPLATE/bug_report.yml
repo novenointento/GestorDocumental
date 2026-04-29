@@ -1,0 +1,28 @@
+name: Bug
+description: Reportar un comportamiento incorrecto
+title: "fix: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Descripcion
+      description: Que ocurre y que esperabas que ocurriera.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducir
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidencia
+      description: Logs, capturas o datos anonimizados.
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impacto
+      description: Alcance funcional, seguridad o datos.

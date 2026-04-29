@@ -1,0 +1,50 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Estado local de asistentes
+.codex
+
+# Entornos
+.env
+.env.*
+!.env.example
+
+# Python futuro
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Node futuro
+node_modules/
+dist/
+build/
+coverage/
+
+# Docker/local
+.docker-data/
+
+# Documentos locales
+documents/local/*
+!documents/local/README.md
+!documents/local/.gitkeep
+
+# Datos y modelos locales
+data/
+models/
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/

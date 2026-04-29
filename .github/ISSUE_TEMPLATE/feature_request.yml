@@ -1,0 +1,27 @@
+name: Feature
+description: Proponer una nueva capacidad
+title: "feat: "
+labels: ["feature", "needs-spec"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema
+      description: Que necesidad resuelve.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Propuesta
+      description: Resultado esperado desde el punto de vista del usuario.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Criterios de aceptacion iniciales
+  - type: textarea
+    id: risks
+    attributes:
+      label: Riesgos o restricciones

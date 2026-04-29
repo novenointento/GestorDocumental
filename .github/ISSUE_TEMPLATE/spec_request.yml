@@ -1,0 +1,25 @@
+name: Spec
+description: Solicitar o definir una spec de desarrollo
+title: "spec: "
+labels: ["spec"]
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Contexto
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Alcance
+    validations:
+      required: true
+  - type: textarea
+    id: out_of_scope
+    attributes:
+      label: Fuera de alcance
+  - type: textarea
+    id: decisions
+    attributes:
+      label: Decisiones pendientes
